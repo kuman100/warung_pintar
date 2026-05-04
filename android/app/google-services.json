@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987881820070",
+    "project_id": "warungpintarapp",
+    "storage_bucket": "warungpintarapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987881820070:android:816839b8d6aace90910967",
+        "android_client_info": {
+          "package_name": "com.example.warung_pintar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD70c7onNTh9ysD3gmqKBk6BhL-ZyMVaM0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
